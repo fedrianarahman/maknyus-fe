@@ -31,7 +31,7 @@ export default function AppLayout() {
           onToggleCollapse={() => setCollapsed((c) => !c)}
           onToggleMobile={() => setMobileOpen((o) => !o)}
         />
-        <main className="flex-1 p-4 md:p-6">
+        <main className="flex-1 p-4 md:p-6 bg-[#F8F9FB]">
           <Outlet />
         </main>
       </div>

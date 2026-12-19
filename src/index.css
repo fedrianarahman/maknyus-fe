@@ -128,3 +128,31 @@
     @apply font-sans;
     }
 }
+
+/* ── POS animations ───────────────────────────────────────────── */
+@keyframes checkmark-pop {
+  0%   { transform: scale(0);   opacity: 0; }
+  60%  { transform: scale(1.15); opacity: 1; }
+  80%  { transform: scale(0.95); }
+  100% { transform: scale(1); }
+}
+@keyframes checkmark-draw {
+  from { stroke-dashoffset: 60; }
+  to   { stroke-dashoffset: 0;  }
+}
+@keyframes error-shake {
+  0%, 100% { transform: translateX(0); }
+  20%       { transform: translateX(-6px); }
+  40%       { transform: translateX(6px); }
+  60%       { transform: translateX(-4px); }
+  80%       { transform: translateX(4px); }
+}
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.animate-checkmark-pop  { animation: checkmark-pop  0.5s cubic-bezier(.36,.07,.19,.97) forwards; }
+.animate-checkmark-draw { animation: checkmark-draw 0.5s ease forwards 0.3s; }
+.animate-error-shake    { animation: error-shake    0.45s ease forwards; }
+.animate-fade-in-up     { animation: fade-in-up     0.35s ease forwards; }

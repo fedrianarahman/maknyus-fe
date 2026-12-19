@@ -16,7 +16,7 @@ export const NAV_SECTIONS: NavSection[] = [
     title: 'Main Menu',
     items: [
       { label: 'Dashboard', path: '/dashboard', icon: LayoutDashboard },
-      { label: 'Penjualan', path: '/penjualan', icon: ShoppingCart },
+      { label: 'Transaksi', path: '/transaksi', icon: ShoppingCart },
       { label: 'Product', path: '/product', icon: Package },
     ],
   },

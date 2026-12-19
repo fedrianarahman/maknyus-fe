@@ -9,6 +9,7 @@ import NotFoundPage from '@/pages/NotFoundPage'
 import ServerErrorPage from '@/pages/ServerErrorPage'
 import KasirPage from '@/pages/KasirPage'
 import ProductPage from '@/pages/ProductPage'
+import TransaksiPage from '@/pages/TransaksiPage'
 export const router = createBrowserRouter([
   {
     // error tak terduga di halaman mana pun -> tampilkan halaman 500
@@ -32,6 +33,7 @@ export const router = createBrowserRouter([
               { path: '/dashboard', element: <DashboardPage /> },
               { path: '/kasir', element: <KasirPage /> },
               { path: '/product', element: <ProductPage /> },
+              { path: '/transaksi', element: <TransaksiPage /> },
               // Contoh membatasi per role nanti:
               // { element: <RoleRoute allow={['OWNER', 'SUPERADMIN']} />,
               //   children: [{ path: '/laporan', element: <LaporanPage /> }] },
