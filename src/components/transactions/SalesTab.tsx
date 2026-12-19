@@ -7,9 +7,9 @@ import OrderDetailModal from './OrderDetailModal'
 import EditOrderModal from './EditOrderModal'
 
 export default function SalesTab() {
-  const [rows, setRows]           = useState<SaleTransaction[]>(MOCK_SALES)
-  const [viewing, setViewing]     = useState<SaleTransaction | null>(null)
-  const [editing, setEditing]     = useState<SaleTransaction | null>(null)
+  const [rows,    setRows]    = useState<SaleTransaction[]>(MOCK_SALES)
+  const [viewing, setViewing] = useState<SaleTransaction | null>(null)
+  const [editing, setEditing] = useState<SaleTransaction | null>(null)
 
   function handleSave(id: string, status: PaymentStatus, tableNo: string) {
     setRows(prev => prev.map(r => r.id === id ? { ...r, status, tableNo } : r))
@@ -22,7 +22,6 @@ export default function SalesTab() {
         onView={setViewing}
         onEdit={setEditing}
         onPrint={printReceiptPdf}
-        onSave={handleSave}
       />
 
       {viewing && (

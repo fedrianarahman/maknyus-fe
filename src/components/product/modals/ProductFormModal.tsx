@@ -33,11 +33,11 @@ export default function ProductFormModal({
   const fileInputRef = useRef<HTMLInputElement>(null)
 
   const isValid =
-    form.name.trim() !== '' &&
-    form.price !== '' &&
-    Number(form.price) > 0 &&
-    form.variant !== '' &&
-    form.status !== ''
+  form.name.trim() !== '' &&
+  form.price !== '' &&
+  Number(form.price) > 0 &&
+  Boolean(form.variant) &&
+  Boolean(form.status)
 
   const handleFile = (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0]
