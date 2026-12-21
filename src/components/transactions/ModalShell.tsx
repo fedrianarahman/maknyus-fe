@@ -16,7 +16,7 @@ export default function ModalShell({ title, subtitle, onClose, children, footer,
       className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/40 backdrop-blur-[2px]"
       onMouseDown={e => { if (e.target === e.currentTarget) onClose() }}
     >
-      <div className={`w-full ${maxW} rounded-2xl bg-white shadow-2xl flex flex-col max-h-[90vh]`}>
+      <div className={`w-full ${maxW} rounded-md bg-white shadow-2xl flex flex-col max-h-[90vh]`}>
         {/* header */}
         <div className="flex items-start justify-between border-b border-neutral-100 px-6 py-4 shrink-0">
           <div>

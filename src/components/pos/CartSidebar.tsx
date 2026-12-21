@@ -97,7 +97,7 @@ export default function CartSidebar(props: Props) {
         <button
           onClick={onCheckout}
           disabled={items.length === 0 || status === 'loading'}
-          className="flex w-full items-center justify-center gap-2 rounded-xl bg-orange-500 py-3 text-sm font-bold text-white shadow-sm transition-colors hover:bg-orange-600 disabled:cursor-not-allowed disabled:opacity-50"
+          className="flex w-full items-center justify-center gap-2 rounded-md bg-orange-500 py-3 text-sm font-bold text-white shadow-sm transition-colors hover:bg-orange-600 disabled:cursor-not-allowed disabled:opacity-50"
         >
           {status === 'loading' ? (
             <>

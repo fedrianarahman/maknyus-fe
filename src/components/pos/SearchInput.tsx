@@ -10,7 +10,7 @@ export default function SearchInput({ value, onChange }: Props) {
         value={value}
         onChange={e => onChange(e.target.value)}
         placeholder="Cari menu..."
-        className="h-8 w-full rounded-lg border border-neutral-200 bg-neutral-50 py-1.5 pl-8 pr-7 text-sm outline-none placeholder:text-neutral-400 focus:border-orange-400 focus:ring-2 focus:ring-orange-400/20 transition-colors"
+        className="h-8 w-full rounded-md border border-neutral-200 bg-neutral-50 py-1.5 pl-8 pr-7 text-sm outline-none placeholder:text-neutral-400 focus:border-orange-400 focus:ring-2 focus:ring-orange-400/20 transition-colors"
       />
       {value && (
         <button

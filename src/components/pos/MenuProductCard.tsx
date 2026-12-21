@@ -6,7 +6,7 @@ interface Props { item: MenuItem; onAdd: (item: MenuItem) => void }
 
 export default function MenuProductCard({ item, onAdd }: Props) {
   return (
-    <div className="group flex flex-col overflow-hidden rounded-xl border border-neutral-100 bg-white shadow-sm transition-shadow hover:shadow-md">
+    <div className="group flex flex-col overflow-hidden rounded-md border border-neutral-100 bg-white shadow-sm transition-shadow hover:shadow-md">
       {/* photo */}
       <div className="aspect-[4/3] w-full overflow-hidden bg-orange-50">
         <img
@@ -24,7 +24,7 @@ export default function MenuProductCard({ item, onAdd }: Props) {
 
         <button
           onClick={() => onAdd(item)}
-          className="mt-auto flex w-full items-center justify-center gap-1.5 rounded-lg bg-orange-500 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-orange-600 active:scale-95"
+          className="mt-auto flex w-full items-center justify-center gap-1.5 rounded bg-orange-500 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-orange-600 active:scale-95"
         >
           <ShoppingCart className="size-3.5" />
           Tambah

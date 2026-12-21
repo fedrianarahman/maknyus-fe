@@ -27,5 +27,5 @@ export interface Expense {
   id: string
   type: string          // jenis pengeluaran
   amount: number        // IDR nominal
-  date: string          // ISO date string
+  date?: string          // ISO date string
 }

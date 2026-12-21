@@ -17,7 +17,7 @@ export default function ExpensesTable({ rows }: { rows: Expense[] }) {
   }
 
   return (
-    <div className="overflow-x-auto rounded-2xl border border-neutral-100 bg-white shadow-sm">
+    <div className="overflow-x-auto rounded border border-neutral-100 bg-white shadow-sm">
       <table className="w-full min-w-[480px] text-sm">
         <thead className="bg-neutral-50 border-b border-neutral-100">
           <tr>
@@ -33,7 +33,7 @@ export default function ExpensesTable({ rows }: { rows: Expense[] }) {
               <td className="px-4 py-3 text-neutral-400 tabular-nums">{i + 1}</td>
               <td className="px-4 py-3 font-medium text-neutral-800">{e.type}</td>
               <td className="px-4 py-3 text-right font-semibold tabular-nums text-neutral-800">{formatRupiah(e.amount)}</td>
-              <td className="px-4 py-3 text-neutral-600">{isoToShort(e.date)}</td>
+              <td className="px-4 py-3 text-neutral-600">{e.date ? isoToShort(e.date) : '-'}</td>
             </tr>
           ))}
         </tbody>

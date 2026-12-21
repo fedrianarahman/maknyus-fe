@@ -36,12 +36,12 @@ export default function VoucherForm({ input, voucher, error, onInputChange, onAp
           onChange={e => onInputChange(e.target.value.toUpperCase())}
           onKeyDown={e => e.key === 'Enter' && onApply()}
           placeholder="Kode voucher..."
-          className="h-8 flex-1 rounded-lg border border-neutral-200 bg-white px-2.5 text-xs outline-none placeholder:text-neutral-400 focus:border-orange-400 focus:ring-2 focus:ring-orange-400/20 transition-colors"
+          className="h-8 flex-1 rounded-md border border-neutral-200 bg-white px-2.5 text-xs outline-none placeholder:text-neutral-400 focus:border-orange-400 focus:ring-2 focus:ring-orange-400/20 transition-colors"
         />
         <button
           onClick={onApply}
           disabled={!input.trim()}
-          className="rounded-lg bg-neutral-800 px-3 text-xs font-semibold text-white hover:bg-neutral-700 disabled:opacity-40 transition-colors"
+          className="rounded-md cursor-pointer bg-neutral-800 px-3 text-xs font-semibold text-white hover:bg-neutral-700 disabled:opacity-40 transition-colors"
         >
           Pakai
         </button>

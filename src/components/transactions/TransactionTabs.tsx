@@ -12,15 +12,15 @@ interface Props {
 
 export default function TransactionTabs({ active, onChange }: Props) {
   return (
-    <div className="inline-flex rounded-xl bg-neutral-100 p-1 gap-1">
+    <div className="flex   items-center rounded p-1 shadow bg-white  gap-1">
       {TABS.map(t => (
         <button
           key={t.id}
           onClick={() => onChange(t.id)}
           className={[
-            'relative rounded-lg px-5 py-1.5 text-sm font-semibold transition-all duration-200',
+            'relative rounded  cursor-pointer px-5 py-1.5 text-sm font-semibold transition-all duration-200',
             active === t.id
-              ? 'bg-white text-neutral-900 shadow-sm'
+              ? 'bg-amber-600 text-white  text-neutral-900 shadow-sm'
               : 'text-neutral-500 hover:text-neutral-700',
           ].join(' ')}
         >

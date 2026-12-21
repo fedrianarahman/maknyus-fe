@@ -19,7 +19,7 @@ export default function ExpensesTab() {
         </div>
         <button
           onClick={() => setAdding(true)}
-          className="flex items-center gap-1.5 rounded-xl bg-orange-500 px-3.5 py-2 text-xs font-semibold text-white shadow-sm hover:bg-orange-600 transition-colors"
+          className="flex items-center gap-1.5 cursor-pointer rounded bg-orange-500 px-3.5 py-2 text-xs font-semibold text-white shadow-sm hover:bg-orange-600 transition-colors"
         >
           <Plus className="size-3.5" />
           Tambah Pengeluaran

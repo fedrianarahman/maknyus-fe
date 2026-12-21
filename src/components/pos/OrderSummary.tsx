@@ -20,7 +20,7 @@ function Row({ label, value, muted, bold }: { label: string; value: string; mute
 
 export default function OrderSummary({ subtotal, discount, tax, total }: Props) {
   return (
-    <div className="flex flex-col gap-2 rounded-xl border border-neutral-200 bg-white p-3">
+    <div className="flex flex-col gap-2 rounded-md border border-neutral-200 bg-white p-3">
       <Row label="Subtotal"  value={formatRupiah(subtotal)} />
       {discount > 0 && (
         <Row label="Diskon" value={`- ${formatRupiah(discount)}`} muted />

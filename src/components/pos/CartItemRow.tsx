@@ -14,7 +14,7 @@ export default function CartItemRow({ item, onIncrement, onDecrement, onRemove }
   const lineTotal = menuItem.price * quantity
 
   return (
-    <div className="flex items-start gap-2.5 rounded-xl bg-white p-2.5 shadow-sm">
+    <div className="flex items-start gap-2.5 rounded-sm bg-white p-2.5 shadow-sm">
       {/* thumbnail */}
       <div className="size-12 shrink-0 overflow-hidden rounded-lg bg-orange-50">
         <img
@@ -34,7 +34,7 @@ export default function CartItemRow({ item, onIncrement, onDecrement, onRemove }
         <div className="flex items-center gap-1.5 mt-0.5">
           <button
             onClick={() => onDecrement(menuItem.id)}
-            className="flex size-5 items-center justify-center rounded-md border border-neutral-200 text-neutral-500 hover:border-orange-400 hover:text-orange-500 transition-colors"
+            className="flex size-5 items-center justify-center cursor-pointer rounded border border-neutral-200 text-neutral-500 hover:border-orange-400 hover:text-orange-500 transition-colors"
           >
             <Minus className="size-3" />
           </button>
@@ -43,7 +43,7 @@ export default function CartItemRow({ item, onIncrement, onDecrement, onRemove }
           </span>
           <button
             onClick={() => onIncrement(menuItem.id)}
-            className="flex size-5 items-center justify-center rounded-md border border-neutral-200 text-neutral-500 hover:border-orange-400 hover:text-orange-500 transition-colors"
+            className="flex size-5 items-center justify-center cursor-pointer rounded border border-neutral-200 text-neutral-500 hover:border-orange-400 hover:text-orange-500 transition-colors"
           >
             <Plus className="size-3" />
           </button>
@@ -55,7 +55,7 @@ export default function CartItemRow({ item, onIncrement, onDecrement, onRemove }
         <p className="text-xs font-bold text-neutral-800 tabular-nums">{formatRupiah(lineTotal)}</p>
         <button
           onClick={() => onRemove(menuItem.id)}
-          className="flex size-5 items-center justify-center rounded-md text-neutral-300 hover:text-red-500 transition-colors"
+          className="flex size-5 items-center justify-center cursor-pointer rounded-md text-neutral-300 hover:text-red-500 transition-colors"
         >
           <Trash2 className="size-3.5" />
         </button>
